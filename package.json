@@ -1,0 +1,18 @@
+{
+  "name": "app",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Esta é uma implementação de referência de uma API de Gateway de Pagamentos, desenvolvida para gerenciar fluxos de cobrança, integração com adquirentes e conciliação de transações. O projeto demonstra padrões de arquitetura robustos para lidar com transações financeiras de alta disponibilidade.",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "@types/node": "^25.2.0",
+    "dotenv": "^17.2.3",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.9.3"
+  }
+}
